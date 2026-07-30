@@ -9,8 +9,7 @@ from prompts import SYSTEM_PROMPT
 
 llm = ChatGoogleGenerativeAI(
     model=MODEL_NAME,
-    api_key = GEMINI_API_KEY,
-    temperature = 0
+    api_key = GEMINI_API_KEY
 )
 
 llm_with_tools = llm.bind_tools(
