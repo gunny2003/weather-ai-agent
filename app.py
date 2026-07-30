@@ -1,17 +1,7 @@
-from utils.weather_client import WeatherClient
+from tools import get_weather
 
-client = WeatherClient()
+result = get_weather.invoke({
+    "city":"Hyderabad"
+})
 
-try:
-    weather = client.get_current_weather("Hyderabad")
-
-    print(weather)
-
-except ValueError as e:
-    print(f"Input Error: {e}")
-
-except RuntimeError as e:
-    print(f"Service Error: {e}")
-
-except Exception as e:
-    print(f"Unexpected Error: {e}")
+print(result)
